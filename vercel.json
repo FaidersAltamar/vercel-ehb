@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://emqnbxuhwsvmbhxdgava.supabase.co/functions/v1/serve-landing-by-host"
+    }
+  ]
+}
