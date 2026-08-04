@@ -1,14 +1,11 @@
-# EHB Landings Router (Vercel)
+# vercel-ehb
 
-Proyecto Vercel mínimo que reescribe TODO el tráfico hacia la edge function `serve-landing-by-host` de Supabase (EnhoraBuena).
+Router Vercel para landings de EnhoraBuena (`ehb-landings`).
 
-## Deploy
+Todo el tráfico entra a `api/proxy.js`, que reenvía a la edge function
+`serve-landing-by-host` con el Host original en `x-forwarded-host` y `?host=`.
 
-1. Importa este repo en Vercel (proyecto sugerido: **ehb-landings**, Team scale-vend).
-2. Framework Preset: **Other**. Build Command vacío. Output Directory vacío.
-3. Deploy.
-4. Conecta el dominio wildcard (`*.landings.enhorabuenagroup.com`) y apex en el panel de Vercel / vía `/admin/dominios`.
+## Dominios
 
-## Cómo funciona
-
-Vercel preserva el `Host` original como `x-forwarded-host`. La edge function busca en `custom_domains` → `sales_pages` y sirve el HTML publicado.
+- Plataforma activa: `*.ehb-landings.nuevodominios213.com`
+- Pendiente DNS Hostinger: `*.landings.enhorabuenagroup.com`
